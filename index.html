@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HNry | Official Tool</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #0a0a0a;
+            color: #fff;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .glitch {
+            font-size: 120px;
+            font-weight: bold;
+            text-shadow: 0.05em 0 0 #ff0000, -0.05em -0.025em 0 #0ff;
+            animation: glitch 725ms infinite;
+        }
+        @keyframes glitch {
+            0% { text-shadow: 0.05em 0 0 #ff0000, -0.05em -0.025em 0 #0ff; }
+            15% { text-shadow: -0.05em -0.025em 0 #ff0000, 0.025em 0.025em 0 #0ff; }
+            50% { text-shadow: 0.025em 0.05em 0 #ff0000, -0.05em -0.025em 0 #0ff; }
+            100% { text-shadow: -0.025em 0 0 #ff0000, -0.025em -0.025em 0 #0ff; }
+        }
+        .subtitle { font-size: 22px; margin-top: 15px; color: #ccc; }
+        .btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 18px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #fff;
+            background: #cc0000;
+            border: 2px solid #ff0000;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .btn:hover { background: #ff0000; box-shadow: 0 0 30px #ff0000; }
+        .footer { margin-top: 50px; font-size: 13px; color: #555; }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="glitch">HNry</h1>
+        <p class="subtitle">GRoup HNry Official Tool</p>
+        <a href="#" class="btn" id="downloadBtn">Download Tool</a>
+        <p class="footer">© HNry. All rights reserved.</p>
+    </div>
+    <script>
+        document.getElementById('downloadBtn').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('سيتم توفير رابط التحميل قريباً - HNry');
+        });
+    </script>
+</body>
+</html>
